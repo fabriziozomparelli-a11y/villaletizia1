@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f7f4ef; }
+img { display: block; }
+button, a { -webkit-tap-highlight-color: transparent; }
